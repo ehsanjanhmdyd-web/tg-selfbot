@@ -9,6 +9,6 @@ WORKDIR /app
 COPY . .
 
 RUN pip install uv && \
-    uv pip install --system -e .
+    uv pip install --system -e . greenlet
 
 CMD ["python", "-m", "selfbot.app"]
